@@ -32,7 +32,7 @@
 ## identifying client objectives
 |sl.no|objectives|
 |---------|----------------------|
-|1|size|
+|1|proper size of the wheel chair to be designed to withstand person weight and height|
 |2|battery size|
 |3|durability|
 |4|proper maintainence|
