@@ -50,3 +50,10 @@ Technologies, Inc.)
 
  The SRMS while deploying a payload from the cargo bay of the Space Shuttle
 A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot
+
+
+## Existing solutions to the given problem
+
+Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
+
+1. 
