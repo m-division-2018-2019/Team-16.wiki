@@ -31,8 +31,9 @@
 
 ## identifying client objectives
 |sl.no|objectives|
-|---------|----------------------|
-|1|proper size of the wheel chair to be designed to withstand person weight and height|
-|2|battery size|
-|3|durability|
-|4|proper maintainence|
+|-|----------------------|
+|1|To collect user requirements from senior citizens.|
+|2|To collect the required sensors and materials.|
+|3|To construct the wheelchair.|
+|4|To develop arduino programmed hand gesture recognition module.|
+|5|To integrate the hand gesture module and the wheelchair.|
