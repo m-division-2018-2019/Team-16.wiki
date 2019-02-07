@@ -103,22 +103,39 @@ The second part of the project is the Wireless Communication between the RF Tran
 Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot.          
 Block Diagram of Hand Gesture Controlled Robot
 The following images show the simple block diagram of Hand Gesture Controlled Robot for both Transmitter and Receiver Parts.
-Transmitter Block Diagram
+
+## Transmitter Block Diagram
  
-Receiver Block Diagram
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-4.jpg)
  
-Circuit Diagram of the Transmitter Section
-The following image shows the circuit diagram of the Transmitter part of the Hand Gesture Controlled Robot project. 
-Components for Transmitter Section
-•	Arduino Nano
-•	434MHz RF Transmitter
-•	HT-12E Encoder IC
-•	MPU6050 Accelerometer/Gyroscope Sensor
-•	750KΩ Resistor
-Circuit Diagram of the Receiver Section
+## Receiver Block Diagram
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-5.jpg)
+ 
+## Circuit Diagram of the Transmitter Section
+The following image shows the circuit diagram of the Transmitter part of the Hand Gesture Controlled Robot project.
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-11.jpg)
+
+
+## Components for Transmitter Section
+•Arduino Nano
+
+•434MHz RF Transmitter
+
+•HT-12E Encoder IC
+
+•MPU6050 Accelerometer/Gyroscope Sensor
+
+•750KΩ Resistor
+
+
+## Circuit Diagram of the Receiver Section
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-10.jpg)
  
  
-Components for Receiver Section
+## Components for Receiver Section
 •	L293D Motor Driver IC
 •	HT-12D Decoder IC
 •	434 MHz RF Receiver
