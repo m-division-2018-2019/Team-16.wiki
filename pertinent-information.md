@@ -1,6 +1,6 @@
 # Pertinent information
 ## introduction:-
-Gesture recognition is a phenomenon
+* Gesture recognition is a phenomenon
 in engineering and language technology with the goal of
 interpreting human gestures via mathematical algorithms.
 Gestures can originate from any bodily motion or state but
@@ -25,7 +25,7 @@ as mouse, keyboards and even touch-screens redundant. Gesture
 recognition can be conducted with techniques from computer
 vision and image processing.
 
-Humans naturally use gesture to communicate. It has been
+* Humans naturally use gesture to communicate. It has been
 demonstrated that young children can readily learn to
 communicate with gesture before they learn to talk. A gesture is
 non-verbal communication made with a part of the body. We use
@@ -35,6 +35,18 @@ without any mechanical devices. Human movements are
 typically analyzed by segmenting them into shorter and
 understandable format. The movements vary person to person. It
 can be used as a command to control different devices of daily
-activities, mobility etc
+activities, mobility etc.
 
-Benefits of gesture controlled devices:-helps illiterate people,handicapped people,drones and 3D cameras to capture photos and videos 
+* Benefits of gesture controlled devices:-helps illiterate people,handicapped people,drones and 3D cameras to capture photos and videos 
+the source of information are given below:
+1.https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiou-6aw6ngAhXch3AKHdJDAjQQjRx6BAgBEAU&url=http%3A%2F%2Fwww.cyberglovesystems.com%2Fcyberglove-ii%2F&psig=AOvVaw2zZvrNYODoS0wIPCXwrhAf&ust=1549625546665404
+The Cyber Glove captures the position and movement of the
+fingers and wrist. It has up to 22 sensors, including three bend
+sensors (including the distal joints) on each finger, four
+abduction sensors, plus sensors measuring thumb crossover,
+palm arch, wrist flexion and wrist abduction. (Photo: Virtual
+Technologies, Inc.)
+* 2.https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiOoeKrxKngAhXHo48KHWT9C9kQjRx6BAgBEAU&url=http%3A%2F%2Fmachineryscene.com%2Fproduct%2Fkawasaki-fs-30l-robots-used-kawasaki-fs-30l-robots-kawasaki-robots%2F&psig=AOvVaw0harrjSc-WL3i8H-i75rP5&ust=1549625854514665
+
+ The SRMS while deploying a payload from the cargo bay of the Space Shuttle
+A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot
