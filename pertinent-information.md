@@ -72,8 +72,6 @@ In this wireless gesture controlled robot project we are going to control a robo
 
 https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-controlled-robot
 
-https://www.youtube.com/watch?v=9evF9PnZ3dw
-
 |![](https://electronicsforu.com/wp-contents/uploads/2016/03/AAF_Fig_1.jpg)
 
 
