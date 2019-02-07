@@ -7,11 +7,11 @@
 |1|what do you want to control with gesture?|
 |2|where will the wheel chair be used?|
 |3|will the wheel chair be used indoor or outdoor?|Establish client's objectives
-|4|what is the maximum price you wil pay for the wheel chair?|
+|4|will the wheel chair be used in buses and trains?|
 |           |                    |              |
 |1|what is the height of the person using it?|
 |2|what is the age of person using the wheel chair?|
-|3|will the wheel chair be used in buses and trains?|Identify constraints
+|3|what is the maximum price you wil pay for the wheel chair?|Identify constraints
 |4|how much space you can provide for the wheel chair?|
 |5|what is the weight of the person using the wheel chair?|
 |             |                   |             |
@@ -21,7 +21,10 @@
 |4|will the wheel chair be used outdoors frequently?|
 # Obtain the information through basic survey and customer interaction and arrive at  requirements
 
-|objective and from lit.survey|requirements|
+|Objective and from lit.survey|Requirements|
 |----------------------------|---------------|
-|1.as per the clients expectations wheel chairs should be usable in outdoors too|
-|2.
+|1.The client will be using the wheelchair in outdoors too.|Shock absorbers and durable tyres will be added to the wheelchair| 
+|2.The client wants to control the wheelchair with hand gestures|The wheelchair should be fitted with a gesture robot|
+|3.The client will use the wheelchair in buses and trains.|The wheelchair should be fitted with hooks and locking systems to park in buses and trains|
+|4.The client requires continuous saline support.|The wheelchair will be fitted with a saline stand.|
+|5.The client will not be able to charge the wheelchair frequently.|The wheelchair should be powered by a solar panel.| 
