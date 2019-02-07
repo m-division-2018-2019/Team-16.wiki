@@ -1,5 +1,5 @@
 # Pertinent information
-## introduction:-
+## Introduction:-
 * Gesture recognition is a phenomenon
 in engineering and language technology with the goal of
 interpreting human gestures via mathematical algorithms.
@@ -53,6 +53,17 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 
 
 ## Existing solutions to the given problem
+1.Wizard's Walking staff:
+
+This project uses the Arduino 101, a battery and an LED strip to make a gesture-controlled Wizard's Walking Staff. We'll define three different light-display "spells" you can summon by moving the staff in one of three gestures.
+
+Tech:
+The code uses the Inertial Measurement Unit in the Arduino 101 to read G-forces, but does not use the Pattern Matching Engine (for an example using the PME, check out Kitty Yeung's PME project). Instead, this code counts quick impulses in the X, Y, and Z directions and summons spells when you perform a certain combination in a short time.
+
+Casting Spells:
+Two quick vertical taps starts a spell, then you can either move the staff sharply forward, left/right, or tap a third time to select one of the three spells, then a final tap casts the spell.
+
+https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?auto=compress&gifq=35&w=1280&h=960&fit=max&fm=mp4
 
 Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
 
