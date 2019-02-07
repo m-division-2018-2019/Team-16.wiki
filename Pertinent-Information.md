@@ -1,4 +1,4 @@
-# Pertinent information
+# Pertinent Information
 ## Introduction:-
 * Gesture recognition is a phenomenon
 in engineering and language technology with the goal of
