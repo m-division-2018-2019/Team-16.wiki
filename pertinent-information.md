@@ -76,7 +76,7 @@ https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-c
 
 ![](https://electronicsforu.com/wp-contents/uploads/2016/03/AAF_Fig_1.jpg)
 
-3.Gesture based TV remote control
+3.Ultrasonic gesture based TV remote control
 
 This is a fairly simple project that is designed to introduce key components to a new Arduino user. I created this in a few hours of tinkering using existing Arduino libraries and a SainSmart starter kit. Real world applications could include users who have difficulty using remote controls or are in food preparation areas etc.
 
