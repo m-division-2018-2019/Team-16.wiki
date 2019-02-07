@@ -66,9 +66,9 @@ Two quick vertical taps starts a spell, then you can either move the staff sharp
 https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?auto=compress&gifq=35&w=1280&h=960&fit=max&fm=mp4
 
 
-2.Gesture controlled robot
+2.Gesture controlled car
 
-In this wireless gesture controlled robot project we are going to control a robot using hand gestures. This is an easy, user-friendly way to interact with robotic systems and robots. An accelerometer is used to detect the tilting position of your hand, and a microcontroller gets different analogue values and generates command signals to control the robot. This concept can be implemented in a robotic arm used for welding or handling hazardous materials, such as in nuclear plants.
+In this wireless gesture controlled robot project we are going to control a robot(car) using hand gestures. This is an easy, user-friendly way to interact with robotic systems and robots. An accelerometer is used to detect the tilting position of your hand, and a microcontroller gets different analogue values and generates command signals to control the robot(car). This concept can be implemented in a robotic arm used for welding or handling hazardous materials, such as in nuclear plants.
 
 https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-controlled-robot
 
