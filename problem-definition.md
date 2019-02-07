@@ -32,8 +32,8 @@
 ## identifying client objectives
 |sl.no|objectives|
 |-|----------------------|
-|1|To collect user requirements from senior citizens.|
-|2|To collect the required sensors and materials.|
-|3|To construct the wheelchair.|
-|4|To develop arduino programmed hand gesture recognition module.|
-|5|To integrate the hand gesture module and the wheelchair.|
+|1|The size of the wheelchair should be compact.|
+|2|The device should work for 24 hours on a single charge.|
+|3|The device should not cost more than rupees 10,000.|
+|4|The device should be reactive to hand gestures.|
+|5|The wheelchair must be rugged enough to use outdoors.|
