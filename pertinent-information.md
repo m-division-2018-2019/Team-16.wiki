@@ -68,7 +68,8 @@ https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?au
 
 Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
 
-Wheelchair
+## Wheelchair
+
 A wheelchair is a chair with wheels, used when walking is difficult or impossible due to illness, injury, or disability. Wheelchairs come in a wide variety of formats to meet the specific needs of their users. They may include specialized seating adaptions, individualized controls, and may be specific to particular activities, as seen with sports wheelchairs and beach wheelchairs. 
 
 Gesture Controlled Robot
