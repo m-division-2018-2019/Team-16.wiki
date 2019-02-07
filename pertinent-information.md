@@ -65,6 +65,56 @@ Two quick vertical taps starts a spell, then you can either move the staff sharp
 
 https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?auto=compress&gifq=35&w=1280&h=960&fit=max&fm=mp4
 
+
 Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
 
-1. 
+Wheelchair
+A wheelchair is a chair with wheels, used when walking is difficult or impossible due to illness, injury, or disability. Wheelchairs come in a wide variety of formats to meet the specific needs of their users. They may include specialized seating adaptions, individualized controls, and may be specific to particular activities, as seen with sports wheelchairs and beach wheelchairs. 
+
+Gesture Controlled Robot
+A gesture controlled robot is a kind of robot which functions depending upon the signals given through hand gestures. Gesture based robots can use different technologies viz. accelerometer based sensing (wired and wireless) or image processing.
+In this project, we have designed a simple Hand Gesture Controlled Robot using Arduino. This Hand Gesture Controlled Robot is based on Arduino Nano, MPU6050, RF Transmitter-Receiver Pair and L293D Motor Driver.
+Even though the title says it as a Hand Gestured Controlled Robot, technically this robot is controlled by the tilt of the hand. 
+Gesture Controlled Wheelchair
+Wheelchair is the best assistive device used by disabled and elder people. Controlling a wheelchair can get quite difficult for the elderly. An easy to operate wheelchair based on hand gestures can make the disabled people independent enough to move around without external help.
+
+Preface
+A Robot is an electro-mechanical system that is operated by a computer program. Robots can be autonomous or semi-autonomous. An autonomous robot is not controlled by human and acts on its own decision by sensing its environment.
+Majority of the industrial robots are autonomous as they are required to operate at high speed and with great accuracy. But some applications require semi-autonomous or human controlled robots.
+Some of the most commonly used control systems are voice recognition, tactile or touch controlled and motion controlled.
+One of the frequently implemented motion controlled robot is a Hand Gesture Controlled Robot. In this project, a hand gesture controlled robot is developed using MPU6050, which is a 3-axis Accelerometer and 3-axis Gyroscope sensor and the controller part is Arduino Nano.
+Instead of using a remote control with buttons or a joystick, the gestures of the hand are used to control the motion of the robot.
+The project is based on wireless communication, where the data from the hand gestures is transmitted to the robot over RF link (RF Transmitter – Receiver pair).
+The project is divided into transmitter and receiver section. The circuit diagram and components are explained separately for both transmitter and receiver sections.
+Principle of Hand Gesture Controlled Robot
+In order to understand the principle of operation of Hand Gesture Controlled Robot, let us divide the project into three parts.
+The first part is getting data from the MPU6050 Accelerometer Gyro Sensor by the Arduino. The Arduino continuously acquires data from the MPU6050 and based on the predefined parameters, it sends a data to the RF Transmitter.
+The second part of the project is the Wireless Communication between the RF Transmitter and RF Receiver. The RF Transmitter, upon receiving data from Arduino (through the Encoder IC), transmits it through the RF Communication to the RF Receiver.
+Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot.          
+Block Diagram of Hand Gesture Controlled Robot
+The following images show the simple block diagram of Hand Gesture Controlled Robot for both Transmitter and Receiver Parts.
+Transmitter Block Diagram
+ 
+Receiver Block Diagram
+ 
+Circuit Diagram of the Transmitter Section
+The following image shows the circuit diagram of the Transmitter part of the Hand Gesture Controlled Robot project. 
+Components for Transmitter Section
+•	Arduino Nano
+•	434MHz RF Transmitter
+•	HT-12E Encoder IC
+•	MPU6050 Accelerometer/Gyroscope Sensor
+•	750KΩ Resistor
+Circuit Diagram of the Receiver Section
+ 
+ 
+Components for Receiver Section
+•	L293D Motor Driver IC
+•	HT-12D Decoder IC
+•	434 MHz RF Receiver
+•	33KΩ Resistor
+•	330Ω Resistor
+•	LED
+•	4 Geared Motors with Wheels
+•	Robot Chassis
+
