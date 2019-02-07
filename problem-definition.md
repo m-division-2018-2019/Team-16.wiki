@@ -28,3 +28,11 @@
 |3.The client will use the wheelchair in buses and trains.|The wheelchair should be fitted with hooks and locking systems to park in buses and trains|
 |4.The client requires continuous saline support.|The wheelchair will be fitted with a saline stand.|
 |5.The client will not be able to charge the wheelchair frequently.|The wheelchair should be powered by a solar panel.| 
+
+## identifying client objectives
+|sl.no|objectives|
+|---------|----------------------|
+|1|size|
+|2|battery size|
+|3|durability|
+|4|proper maintainence|
