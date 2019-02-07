@@ -147,13 +147,21 @@ The following image shows the circuit diagram of the Transmitter part of the Han
  
 ## Components for Receiver Section
 •	L293D Motor Driver IC
+
 •	HT-12D Decoder IC
+
 •	434 MHz RF Receiver
+
 •	33KΩ Resistor
+
 •	330Ω Resistor
+
 •	LED
+
 •	4 Geared Motors with Wheels
+
 •	Robot Chassis
+
 
 |S.No|Components/Parts used|Mechanisms/Working principal identified |Links|
 |----|---------------------|----------------------------------------|-----|
