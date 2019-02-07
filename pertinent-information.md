@@ -65,6 +65,8 @@ Two quick vertical taps starts a spell, then you can either move the staff sharp
 
 https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?auto=compress&gifq=35&w=1280&h=960&fit=max&fm=mp4
 
+![](https://hackster.imgix.net/uploads/attachments/310392/staff2_BruXqrAuZO.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
+
 
 2.Gesture controlled car
 
@@ -72,7 +74,15 @@ In this wireless gesture controlled robot project we are going to control a robo
 
 https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-controlled-robot
 
-|![](https://electronicsforu.com/wp-contents/uploads/2016/03/AAF_Fig_1.jpg)
+![](https://electronicsforu.com/wp-contents/uploads/2016/03/AAF_Fig_1.jpg)
+
+3.Gesture based TV remote control
+
+This is a fairly simple project that is designed to introduce key components to a new Arduino user. I created this in a few hours of tinkering using existing Arduino libraries and a SainSmart starter kit. Real world applications could include users who have difficulty using remote controls or are in food preparation areas etc.
+
+https://youtu.be/VdtUOSBrZIo
+
+![](https://cdn.instructables.com/FIT/8TO4/HJFXHMG7/FIT8TO4HJFXHMG7.LARGE.jpg?auto=webp&width=400&crop=3:2)
 
 
 Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
