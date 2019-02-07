@@ -155,3 +155,13 @@ The following image shows the circuit diagram of the Transmitter part of the Han
 •	4 Geared Motors with Wheels
 •	Robot Chassis
 
+|S.No|Components/Parts used|Mechanisms/Working principal identified |Links|
+|----|---------------------|----------------------------------------|-----|
+|1|MPU6050|The MPU6050 is one of the most commonly used Sensor Modules by hobbyists and enthusiasts. It consists of Accelerometer and Gyroscope on the same IC and provides 6 Degrees of Freedom (3-axis of Accelerometer and 3-axis of Gyroscope).|https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-12.jpg|
+|2|RF Transmitter and Receiver Modules|The communication between transmitter and receiver is using RF modules. A 434 MHz transmitter and receiver pair are used in this project.
+HT-12E
+It is an encoder IC that converts the 4-bit parallel data into serial data in order to transmit over RF link.
+HT-12D
+It is a decoder IC that converts the serial data received by the RF Receiver into 4-bit parallel data. This parallel data can be used to drive the motors.|https://www.electronicshub.org/wp-content/uploads/2015/12/RF-Link-with-Encoder-and-Decoder.jpg|
+
+
