@@ -37,3 +37,10 @@
 |3|The device should not cost more than rupees 10,000.|
 |4|The device should be reactive to hand gestures.|
 |5|The wheelchair must be rugged enough to use outdoors.|
+
+|##Objectives|##Size|##Battery|##Cost|#Rugged|
+|------------|------|---------|------|--------|
+|##Size|*|0|1|1|
+|##Battery|1|*|1|1|
+|##Cost|0|0|*|1|
+|#Rugged|0|1|0|*|
