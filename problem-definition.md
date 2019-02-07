@@ -10,15 +10,15 @@
 |4|will the wheel chair be used in buses and trains?|
 |           |                    |              |
 |1|what is the height of the person using it?|
-|2|what is the age of person using the wheel chair?|
-|3|what is the maximum price you wil pay for the wheel chair?|Identify constraints
+|2|what must be age of person using the wheel chair?|
+|3|what is the maximum price you will pay for the wheel chair?|Identify constraints
 |4|how much space you can provide for the wheel chair?|
 |5|what is the weight of the person using the wheel chair?|
 |             |                   |             |
 |1|does the person using the wheel chair have any special medical ailments?|
 |2|does the person using the wheel chair having any specific muscular pain?| Establish functions
 |3|can the wheel chair be recharged frequently?|
-|4|will the wheel chair be used outdoors frequently?|
+
 # Obtain the information through basic survey and customer interaction and arrive at  requirements
 
 |Objective and from lit.survey|Requirements|
@@ -44,3 +44,32 @@
 |Battery|1|*|1|1|
 |Cost|0|0|*|1|
 |Rugged|0|0|0|*|
+
+|sl.no|objectives|
+|------------|-----------------|
+|1|battery|
+|2|size|
+|3|cost|
+|4|rugged|
+
+## problem definition  version 1.1
+designing a wheel chair for indoor purpose and making it compatible  rugged to use outdoor too and such that it can able to fit and travel in both buses and trains.
+
+## identify the constraints
+1. height of the person ->6 ft
+2.age of the person 25-60
+3.cost should not exceed more than 10,000
+4.weight of the person should not exceed 80 kgs
+
+## problem definition version 1.2
+design a wheel chair such that height and weight of the person should not exceed more than 6ft and 80kgs respectively and age of the person should be in the range of 25-60 and cost of the wheel chair should not exceed more than 10,000
+
+## establish functions
+
+1.the wheelchair should be equipped with medical ailments
+2.installing cushion support
+3.recharged frequently such that it works 24*7
+
+## Problem definition version 1.3
+
+design a wheelchair for indoor purpose such that it must be compatible rugged to use outdoor also and the person using the chair should be restricted to the above mentioned constraints and total cost should not exceed more than 10,000 and it should be equipped with medical ailments and providing cushion support to reduce the muscle pain due to prolong  exposure to one place and it is recharged frequently such it is available all the time.
