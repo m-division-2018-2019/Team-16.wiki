@@ -8,7 +8,6 @@
 |2|where will the wheel chair be used?|
 |3|will the wheel chair be used indoor or outdoor?|Establish client's objectives
 |4|what is the maximum price you wil pay for the wheel chair?|
-|5|will the wheel chair be used indoor or outdoor?|
 |           |                    |              |
 |1|what is the height of the person using it?|
 |2|what is the age of person using the wheel chair?|
