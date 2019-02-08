@@ -2,7 +2,7 @@
 ### Designer: Rohit,Utkarsh,Soujanya,Sneha
 ### Client: Engineering Exploration faculty
 ### User: Physically disabled and senior citizens
-|sl.no|Questions such as|This question helps designer  too|
+|sl.no|Questions such as|This question helps designer  to|
 |---------|------------------|-----------|
 |1|what do you want to control with gesture?|
 |2|where will the wheel chair be used?|
