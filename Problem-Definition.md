@@ -45,6 +45,16 @@
 |Cost|0|0|*|1|
 |Rugged|0|0|0|*|
 
+Rank the objectives
+
+1.Rugged
+
+2.Cost
+
+3.Battery
+
+4.Size
+
 ## Problem definition  version 1.1
 Designing a wheel chair for indoor purpose and making it compatible and enough rugged to use outdoor too,and such that it can able to fit and travel in both buses and trains.
 
