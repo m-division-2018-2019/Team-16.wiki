@@ -1,4 +1,4 @@
-# Pertinent Information
+# Pertinent information
 ## Introduction:-
 * Gesture recognition is a phenomenon
 in engineering and language technology with the goal of
@@ -53,7 +53,7 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 
 
 ## Existing solutions to the given problem
-## 1.Wizard's Walking staff:
+1.Wizard's Walking staff:
 
 This project uses the Arduino 101, a battery and an LED strip to make a gesture-controlled Wizard's Walking Staff. We'll define three different light-display "spells" you can summon by moving the staff in one of three gestures.
 
@@ -68,7 +68,7 @@ https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?au
 ![](https://hackster.imgix.net/uploads/attachments/310392/staff2_BruXqrAuZO.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
 
 
-## 2.Gesture controlled car
+2.Gesture controlled car
 
 In this wireless gesture controlled robot project we are going to control a robot(car) using hand gestures. This is an easy, user-friendly way to interact with robotic systems and robots. An accelerometer is used to detect the tilting position of your hand, and a microcontroller gets different analogue values and generates command signals to control the robot(car). This concept can be implemented in a robotic arm used for welding or handling hazardous materials, such as in nuclear plants.
 
@@ -76,7 +76,7 @@ https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-c
 
 ![](https://electronicsforu.com/wp-contents/uploads/2016/03/AAF_Fig_1.jpg)
 
-## 3.Ultrasonic gesture based TV remote control
+3.Ultrasonic gesture based TV remote control
 
 This is a fairly simple project that is designed to introduce key components to a new Arduino user. They created this in a few hours of tinkering using existing Arduino libraries and a SainSmart starter kit. Real world applications could include users who have difficulty using remote controls or are in food preparation areas etc.
 
@@ -85,10 +85,11 @@ https://youtu.be/VdtUOSBrZIo
 ![](https://cdn.instructables.com/FIT/8TO4/HJFXHMG7/FIT8TO4HJFXHMG7.LARGE.jpg?auto=webp&width=400&crop=3:2)
 
 
-## Gesture controlled Wheelchair
+Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
+
+## Wheelchair
 
 A wheelchair is a chair with wheels, used when walking is difficult or impossible due to illness, injury, or disability. Wheelchairs come in a wide variety of formats to meet the specific needs of their users. They may include specialized seating adaptions, individualized controls, and may be specific to particular activities, as seen with sports wheelchairs and beach wheelchairs. 
-Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
 
 Gesture Controlled Robot
 A gesture controlled robot is a kind of robot which functions depending upon the signals given through hand gestures. Gesture based robots can use different technologies viz. accelerometer based sensing (wired and wireless) or image processing.
@@ -146,33 +147,21 @@ The following image shows the circuit diagram of the Transmitter part of the Han
  
 ## Components for Receiver Section
 •	L293D Motor Driver IC
-
 •	HT-12D Decoder IC
-
 •	434 MHz RF Receiver
-
 •	33KΩ Resistor
-
 •	330Ω Resistor
-
 •	LED
-
 •	4 Geared Motors with Wheels
-
 •	Robot Chassis
-
 
 |S.No|Components/Parts used|Mechanisms/Working principal identified |Links|
 |----|---------------------|----------------------------------------|-----|
 |1|MPU6050|MPU 6050 sensor works on the principle of MEMS (micro electro mechanically system) technology. Basically, this sensor module is a six DOF (degree of freedom) or six axis sensor module therefore it has six outputs. From these six outputs values, three are come form gyroscope and three are come from accelerometer.|https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-12.jpg|
-|2|HT-12E|The communication between transmitter and receiver is using RF modules:. A 434 MHz transmitter and receiver pair are used in this project.It is an encoder IC that converts the 4-bit parallel data into serial data in order to transmit over RF link.HT-12E is an encoder IC that is often associated with RF Transmitter module. It converts the 12-bit parallel data to serial data. The 12-bit data is divided into address and data bits. A0 to A7 (Pin 1 to Pin8) are the address bits and they are used for secure transmission of the data. These pins can be either left open or connected to ground (Vss). In this circuit, Pin 1 to Pin 9 (A0 – A7 and Vss) of HT-12E are connected to ground.|https://gadgetronicx.com/wp-content/uploads/2013/12/HT12E-pin-diagram-configuration.jpg||
-|3|HT-12D|It is a decoder IC that converts the serial data received by the RF Receiver into 4-bit parallel data. This parallel data can be used to drive the motors.HT-12D is the decoder IC that is often associated with RF Receiver. It converts the serial data received by the RF link into parallel data. A0 to A7 (Pin 1 to Pin 8) are the address pins and must be matched with the address pins of the encoder.Since the address pins of encoder (HT-12E) are grounded, the address pins of decoder must also be grounded. Hence, pins 1 to 9 (A0 – A7 and Vss) are connected to ground. The serial data from the RF Receiver is given to Din (Pin 14) of the decoder IC|https://www.engineersgarage.com/sites/default/files/HT12D_1.jpg|
-|4|L293D motor driver IC |L293D motor driver IC is used to provide the necessary current (for both forward and reverse directions) to the motors. Pins 1 and 9 are the enable pins and are connected to VCC (+5v) along with Pin 16 (which is the logic supply). Pins 3 – 6 and 11 – 14 are the outputs and are connected to the four motors.Pin 8 is the Motor Supply Pin and is connected to a separate power supply. Hence, you will need two batteries in the Receiver Section; one for the Circuit and one for the motors.|https://potentiallabs.com/cart/image/cache/catalog/L293D_1-800x800.jpg|
-|5|750KΩ resistor| A 750KΩ resistor is connected between these pins to enable the oscillator. Dout (Pin 17) is the serial data out pin. It is connected to the data in pin of the RF Transmitter.|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1SVsanH1Trj491v0a3mG8kQlnshfLoVocswBHuNXWodlOg96u|
-|6|Arduino nano|The Arduino Nano is a small, complete, and breadboard-friendly board based on the ATmega328P; offers the same connectivity and specs of the UNO board in a smaller form factor.|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTupfkSi1eOeB1-rwjBibIMKz8olEZaWb8O3Bgk6FXZh32r6iGj|
-
-The Arduino Nano is programmed using the Arduino Software (IDE), our Integrated Development Environment common to all our boards and running both online and offline.
-
+|2|HT-12E|The communication between transmitter and receiver is using RF modules:. A 434 MHz transmitter and receiver pair are used in this project.It is an encoder IC that converts the 4-bit parallel data into serial data in order to transmit over RF link.HT-12E is an encoder IC that is often associated with RF Transmitter module. It converts the 12-bit parallel data to serial data. The 12-bit data is divided into address and data bits. A0 to A7 (Pin 1 to Pin8) are the address bits and they are used for secure transmission of the data. These pins can be either left open or connected to ground (Vss). In this circuit, Pin 1 to Pin 9 (A0 – A7 and Vss) of HT-12E are connected to ground.|
+|3|HT-12D|It is a decoder IC that converts the serial data received by the RF Receiver into 4-bit parallel data. This parallel data can be used to drive the motors.HT-12D is the decoder IC that is often associated with RF Receiver. It converts the serial data received by the RF link into parallel data. A0 to A7 (Pin 1 to Pin 8) are the address pins and must be matched with the address pins of the encoder.Since the address pins of encoder (HT-12E) are grounded, the address pins of decoder must also be grounded. Hence, pins 1 to 9 (A0 – A7 and Vss) are connected to ground. The serial data from the RF Receiver is given to Din (Pin 14) of the decoder IC|
+|4|L293D motor driver IC |L293D motor driver IC is used to provide the necessary current (for both forward and reverse directions) to the motors. Pins 1 and 9 are the enable pins and are connected to VCC (+5v) along with Pin 16 (which is the logic supply). Pins 3 – 6 and 11 – 14 are the outputs and are connected to the four motors.Pin 8 is the Motor Supply Pin and is connected to a separate power supply. Hence, you will need two batteries in the Receiver Section; one for the Circuit and one for the motors.|
+|5|750KΩ resistor| A 750KΩ resistor is connected between these pins to enable the oscillator. Dout (Pin 17) is the serial data out pin. It is connected to the data in pin of the RF Transmitter.|
 
 
 ## Working of Hand Gesture Controlled Robot
@@ -188,8 +177,6 @@ At the receiver section, the RF Receiver receives the serial data and transmits 
 ## Applications
 
 1.Wireless controlled robots are very useful in many applications like remote surveillance, military etc.
-
 2.Hand gesture controlled robot can be used by physically challenged in wheelchairs.
-
 3.Hand gesture controlled industrial grade robotic arms can be developed.
 
