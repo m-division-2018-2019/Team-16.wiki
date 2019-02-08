@@ -56,7 +56,7 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 
 
 ## Existing solutions to the given problem
-1.Wizard's Walking staff:
+## 1.Wizard's Walking staff:
 
 This project uses the Arduino 101, a battery and an LED strip to make a gesture-controlled Wizard's Walking Staff. We'll define three different light-display "spells" you can summon by moving the staff in one of three gestures.
 
@@ -71,7 +71,7 @@ https://hackster.imgix.net/uploads/attachments/311094/bluespin_mwAm4uwKkf.gif?au
 ![](https://hackster.imgix.net/uploads/attachments/310392/staff2_BruXqrAuZO.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
 
 
-2.Gesture controlled car
+## 2.Gesture controlled car
 
 In this wireless gesture controlled robot project we are going to control a robot(car) using hand gestures. This is an easy, user-friendly way to interact with robotic systems and robots. An accelerometer is used to detect the tilting position of your hand, and a microcontroller gets different analogue values and generates command signals to control the robot(car). This concept can be implemented in a robotic arm used for welding or handling hazardous materials, such as in nuclear plants.
 
@@ -79,7 +79,7 @@ https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-c
 
 ![](https://electronicsforu.com/wp-contents/uploads/2016/03/AAF_Fig_1.jpg)
 
-3.Ultrasonic gesture based TV remote control
+## 3.Ultrasonic gesture based TV remote control
 
 This is a fairly simple project that is designed to introduce key components to a new Arduino user. They created this in a few hours of tinkering using existing Arduino libraries and a SainSmart starter kit. Real world applications could include users who have difficulty using remote controls or are in food preparation areas etc.
 
@@ -90,7 +90,7 @@ https://youtu.be/VdtUOSBrZIo
 
 Manual Wheelchairs are the type of device that a person must move themselves without the assistance of a battery. You can choose from self-propel, which requires the user to propel with the use of their limbs, and companion propelled, which means that you must have a person to push you.
 
-## Wheelchair
+##Gesture controlled Wheelchair
 
 A wheelchair is a chair with wheels, used when walking is difficult or impossible due to illness, injury, or disability. Wheelchairs come in a wide variety of formats to meet the specific needs of their users. They may include specialized seating adaptions, individualized controls, and may be specific to particular activities, as seen with sports wheelchairs and beach wheelchairs. 
 
@@ -150,12 +150,19 @@ The following image shows the circuit diagram of the Transmitter part of the Han
  
 ## Components for Receiver Section
 •	L293D Motor Driver IC
+
 •	HT-12D Decoder IC
+
 •	434 MHz RF Receiver
+
 •	33KΩ Resistor
+
 •	330Ω Resistor
+
 •	LED
+
 •	4 Geared Motors with Wheels
+
 •	Robot Chassis
 
 |S.No|Components/Parts used|Mechanisms/Working principal identified |Links|
