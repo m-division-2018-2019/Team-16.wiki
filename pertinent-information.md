@@ -196,3 +196,13 @@ At the receiver section, the RF Receiver receives the serial data and transmits 
 
 3.Hand gesture controlled industrial grade robotic arms can be developed.
 
+## References
+
+https://www.youtube.com/watch?v=4beuP1NynuQ
+
+https://www.youtube.com/watch?v=ezhY2qPiRcs
+
+https://www.slideshare.net/noufalnechiyan/hand-gesture-controlled-wheel-chair-56228325
+
+https://www.youtube.com/watch?v=Pz-DJFZWnP0
+
