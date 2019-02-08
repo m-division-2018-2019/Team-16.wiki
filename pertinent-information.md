@@ -187,6 +187,8 @@ At the receiver section, the RF Receiver receives the serial data and transmits 
 ## Applications
 
 1.Wireless controlled robots are very useful in many applications like remote surveillance, military etc.
+
 2.Hand gesture controlled robot can be used by physically challenged in wheelchairs.
+
 3.Hand gesture controlled industrial grade robotic arms can be developed.
 
