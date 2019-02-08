@@ -29,7 +29,7 @@
 |4.The client requires continuous saline support.|The wheelchair will be fitted with a saline stand.|
 |5.The client will not be able to charge the wheelchair frequently.|The wheelchair should be powered by a solar panel.| 
 
-## identifying client objectives
+## Identifying client objectives
 |sl.no|objectives|
 |-|----------------------|
 |1|The size of the wheelchair should be compact.|
