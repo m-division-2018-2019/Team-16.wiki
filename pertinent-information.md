@@ -1,5 +1,8 @@
+# Need statement:
+### To design an easy to to operate wheel chair based on hand gesture,making physically disabled people and senior citizens independent enough to move around without any external help.
+
 # Pertinent information
-## Introduction:-
+## Introduction:
 * Gesture recognition is a phenomenon
 in engineering and language technology with the goal of
 interpreting human gestures via mathematical algorithms.
