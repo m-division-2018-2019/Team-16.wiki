@@ -17,65 +17,57 @@
 |5|In how much time should the machine be ready?|2 months|
 |6|What should be the range of the machine?|The range must be 4-5m|
 |7|Are there any other constraints?|There arm shouldn't be sharp thus not damaging the object being carried|
- 
-|             |                   |             |      | 
-|1|?||
-|2|does the person using the wheel chair having any specific muscular pain?|| Establish functions
-|3|can the wheel chair be recharged frequently?||
+ |             |                   |             |      | 
+|1|What kind of objects will the machine carry?|The machine will carry cubical boxes.|
+|2|How do you want to enhance safety of the machine?|The machine will be fitted with LED alert lights| Establish functions
+|3|?||
 
-# Obtain the information through basic survey and customer interaction and arrive at  requirements
-
-|Objective and from lit.survey|Requirements|
-|----------------------------|---------------|
-|1.The client will be using the wheelchair in outdoors too.|Shock absorbers and durable tyres will be added to the wheelchair| 
-|2.The client wants to control the wheelchair with hand gestures|The wheelchair should be fitted with a gesture robot|
-|3.The client will use the wheelchair in buses and trains.|The wheelchair should be fitted with hooks and locking systems to park in buses and trains|
-|4.The client requires continuous saline support.|The wheelchair will be fitted with a saline stand.|
-|5.The client will not be able to charge the wheelchair frequently.|The wheelchair should be powered by a solar panel.| 
-
-## Identifying client objectives
+## Objectives
 |sl.no|objectives|
 |-|----------------------|
-|1|The size of the wheelchair should be compact.|
-|2|The device should work for 24 hours on a single charge.|
-|3|The device should not cost more than rupees 10,000.|
-|4|The device should be reactive to hand gestures.|
-|5|The wheelchair must be rugged enough to use outdoors.|
+|1|The machine must be able to sustain the payload.|
+|2|The machine should be efficient and reactive.It should perform the to and fro motion frequently in minimum time.|
+|3|The device should be compact and must work in places where human manual work is not possible.|
+|4|The machine should be affordable.|
 
-|Objectives|Size|Battery|Cost|Rugged|
-|------------|------|---------|------|--------|
-|Size|*|0|1|1|
-|Battery|1|*|1|1|
-|Cost|0|0|*|1|
-|Rugged|0|0|0|*|
+|Objectives|Compact|Time efficiency|Safety(LED system)|Stability (with the load)|Score|
+|------------|------|---------|------|--------|--------|
+|Compact|*|0|0|0|0|
+|Time efficiency|1|*|1|0|2|
+|Safety|1|0|*|0|1|
+|Stability|1|1|1|*|3|
 
-Rank the objectives
+## Objectives ranked in order of decreasing value of importance
 
-1.Rugged
+1. Stability with the load
 
-2.Cost
+2. Time Efficiency
 
-3.Size
+3. Safety with LED system
 
-4.Battery
+4. Compact
 
 ## Problem definition  version 1.1
-Designing a wheel chair for indoor purpose and making it compatible and enough rugged to use outdoor too,and such that it can able to fit and travel in both buses and trains.
+"Design a gesture controlled robot which is compact, stable while carrying the payload, is time efficient and performs the required number of to and fro motion in given time and is affordable.
 
 ## Identify the constraints
-1.Height of the person ->6 ft
-2.Age of the person 25-60
-3.Cost should not exceed more than 10,000
-4.Weight of the person should not exceed 80 kgs
+1.The payload to be carried should not weigh more than 100 grams.
+2.The cost of machine making should not exceed Rs.5000.
+3.The robot will be used for a time span of 1 hour continuously.
+4.The robot should not weigh more than 1.5 kilograms.
+5.The locomotives' edges should not be sharp to prevent the cutting of the object.
+6.The time given to complete the project is 2 months.
+7.The parts of the robot should not be exposed except for the locomotives and the payload carrier.
 
 ## Problem definition version 1.2
-Design a wheel chair such that it can carry a person upto 6ft tall and weighs upto 80kgs. Designed for a person of the age group 40-60 and cost of the wheel chair should not exceed than 10,000.
+“Design a gesture controlled robot which is compact and stable while carrying a payload, is time efficient and performs the required number of to and fro motions in required time and is affordable. The payload to be carried should weigh less than 100 grams, robot should weigh less than 1.5 kilograms, should work for a span of 1 hour continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.5000 in making. The time given to complete the project is 2 months.
 
 ## Establish functions
 
-1.The wheelchair should be equipped with a saline stand.
-2.Instaled with cushion supports.
-3. With a battery big enough to run a single day on one charge.
+1.The machine should carry the products.
+2.The machine is controlled by mobile gestures.
+3.The machine should alert the person standing infront of it.
+4.The machine should complete the two and fro motions in minimum time. 
 
 ## Problem definition version 1.3
 
