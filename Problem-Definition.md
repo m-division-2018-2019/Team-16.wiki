@@ -16,11 +16,12 @@
 |4|Are there any financial constraints?|The machine must not cost more than Rs. 5000| 
 |5|In how much time should the machine be ready?|2 months|
 |6|What should be the range of the machine?|The range must be 4-5m|
-|7|Are there any other constraints?|There arm shouldn't be sharp thus not damaging the object being carried|
+|7|What kind of design do you expect?|No other parts of the machine should be exposed except for the locomotives and the payload carrier.
+|8|Are there any other constraints?|There arm shouldn't be sharp thus not damaging the object being carried|
  |             |                   |             |      | 
 |1|What kind of objects will the machine carry?|The machine will carry cubical boxes.|
 |2|How do you want to enhance safety of the machine?|The machine will be fitted with LED alert lights| Establish functions
-|3|?||
+|3|Which type of gestures will control the robot?|The robot will be controlled by mobile getures.|
 
 ## Objectives
 |sl.no|objectives|
@@ -71,4 +72,4 @@
 
 ## Problem definition version 1.3
 
-Designing a wheelchair for indoor purpose such that it must be rugged  enough to use outdoor too and the  chair should obey the above mentioned constraints and total cost should not exceed more than 10,000.It should be equipped with a saline stand and is provided with cushion support to reduce the muscle pain making it usable for long time also .It should have a battery long enough to work a whole day on one charge.
+“Design a gesture controlled robot which is compact and stable while carrying a payload, is time efficient and performs the required number of to and fro motions in required time and is affordable. The payload to be carried should weigh less than 100 grams, robot should weigh less than 1.5 kilograms, should work for a span of 1 hour continuously, should not expose any parts except for the locomotives and the payload carrier, should not have sharp edges for the locomotives and should cost less than Rs.5000 in making. The time given to complete the project is 2 months. The robot should be controlled by mobile gestures carrying products and should return to the initial point. It should also alert the person who is walking infront of it with LEDs.”
