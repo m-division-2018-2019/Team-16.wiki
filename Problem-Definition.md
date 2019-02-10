@@ -1,7 +1,7 @@
 # Problem Definition:
 ### Designer: Rohit,Utkarsh,Soujanya,Sneha
 ### Client: Engineering Exploration faculty
-### User: Physically disabled and senior citizens
+### User: Factories and Supermarkets
 |sl.no|Questions|Answers|This question helps designer  to|
 |---------|------------------|---------|-----------|
 |1|What is the need?|To design and develop a pick and place robot controlled by gestures|
