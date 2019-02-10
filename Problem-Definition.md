@@ -2,22 +2,26 @@
 ### Designer: Rohit,Utkarsh,Soujanya,Sneha
 ### Client: Engineering Exploration faculty
 ### User: Physically disabled and senior citizens
-|sl.no|Questions such as|This question helps designer  to|
-|---------|------------------|-----------|
-|1|what do you want to control with gesture?|
-|2|where will the wheel chair be used?|
-|3|will the wheel chair be used indoor or outdoor?|Establish client's objectives
-|4|will the wheel chair be used in buses and trains?|
-|           |                    |              |
-|1|what is the height of the person using it?|
-|2|what must be age of person using the wheel chair?|
-|3|what is the maximum price you will pay for the wheel chair?|Identify constraints
-|4|how much space you can provide for the wheel chair?|
-|5|what is the weight of the person using the wheel chair?|
-|             |                   |             |
-|1|does the person using the wheel chair have any special medical ailments?|
-|2|does the person using the wheel chair having any specific muscular pain?| Establish functions
-|3|can the wheel chair be recharged frequently?|
+|sl.no|Questions|Answers|This question helps designer  to|
+|---------|------------------|---------|-----------|
+|1|What is the need?|To design and develop a pick and place robot controlled by gestures|
+|2|Where will the machine be used?|In factories to automate any manual task.|
+|3|How do you want the machine to be operated?|The machine should semi-automatic i.e controlled by gestures.|Establish client's objectives
+|4|How fast should the machine move?|The machine should move at 2kmph|
+|5|Are there any other objectives?|The machine should be very responsive|
+|           |                    |              ||
+|1|What is the weight of the payload the machine must carry?|The machine must carry a weight of 100 grams.|
+|2|What must be the weight of the machine?|In the range of 1-1.5 kgs|
+|3|For how many hours will it be used?|1 hour continuously|Identify constraints
+|4|Are there any financial constraints?|The machine must not cost more than Rs. 5000| 
+|5|In how much time should the machine be ready?|2 months|
+|6|What should be the range of the machine?|The range must be 4-5m|
+|7|Are there any other constraints?|There arm shouldn't be sharp thus not damaging the object being carried|
+ 
+|             |                   |             |      | 
+|1|?||
+|2|does the person using the wheel chair having any specific muscular pain?|| Establish functions
+|3|can the wheel chair be recharged frequently?||
 
 # Obtain the information through basic survey and customer interaction and arrive at  requirements
 
