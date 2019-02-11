@@ -53,11 +53,17 @@
 
 ## Identify the constraints
 1.The payload to be carried should not weigh more than 100 grams.
+
 2.The cost of machine making should not exceed Rs.5000.
+
 3.The robot will be used for a time span of 1 hour continuously.
+
 4.The robot should not weigh more than 1.5 kilograms.
+
 5.The locomotives' edges should not be sharp to prevent the cutting of the object.
+
 6.The time given to complete the project is 2 months.
+
 7.The parts of the robot should not be exposed except for the locomotives and the payload carrier.
 
 ## Problem definition version 1.2
