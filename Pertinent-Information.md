@@ -52,6 +52,14 @@ Our project can be further extended by introducing sensors/wireless sensor netwo
 
 ![](https://cdn.instructables.com/FDB/8V6C/HYE5Y0LQ/FDB8V6CHYE5Y0LQ.LARGE.jpg?auto=webp&width=933)
 
+# Components Requried
+|Component|Image|Function|Links|
+|------------------|---------------------|----------------------|-----------------------------------|
+|Accelerometer|![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)|An accelerometer is a one type of sensor and it gives an analog data while moving in the direction of X, Y and Z. These directions depend on the type of sensor.This sensor consists of arrow directions, if we tilt the sensor in one direction, then the data at the particular pin will change in the form of analog. The accelerometer consists of six pins.|
+|DC motors|
+
+
+
 ### Working:
 Working of a Basic Pick N Place Robot:
 The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
