@@ -10,27 +10,26 @@ Robots are playing an important role in automation across all the sectors like c
 
  Required Components
 
-1. Hand gesture controlled car using Arduino
 
-2. DC Motors
+1. DC Motors
 
-3. Accelerometer
+2. Accelerometer
 
-4. HT12D
+3. HT12D
 
-5. HT12E
+4. HT12E
 
-6. RF Pair
+5. RF Pair
 
-7. Motor Driver L293D
+6. Motor Driver L293D
 
-8. 9 Volt Battery
+7. 9 Volt Battery
 
-9. Battery Connector
+8. Battery Connector
 
-10. USB cable
+9. USB cable
 
-11. Robot Chasis
+10. Robot Chasis
 
 ### Working
 Gesture controlled robot moves according to hand movement as we place transmitter in our hand. When we tilt hand in front side, robot start to moving forward and continues moving forward until next command is given.
