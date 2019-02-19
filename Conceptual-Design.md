@@ -11,3 +11,10 @@ Design a gesture controlled robot which is compact and stable while carrying a p
 |Mobile Gestures (Data)||
 |Information about the surroundings (Data)|Safety alerts (Data)|
 |Object to be moved (Material)|Moved Object (Material)|
+
+## Black Box
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/girhub.jpg?raw=true)
+
+
+##Glass Box
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/glassbox.jpg?raw=true)
