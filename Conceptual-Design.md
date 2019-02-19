@@ -19,8 +19,12 @@ Design a gesture controlled robot which is compact and stable while carrying a p
 ## Glass Box
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/glassbox.jpg?raw=true)
 
+## Function Chart
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/func.jpg?raw=true)
+
+
 ## Morphological Chart
-|**Picking Mechanism**|Electro-magnets|Gear|Rack an pinion|
-|---------------------|----------------|-------------|------------|
-|**Movement Mechanism**|Chain mechanism|Wheel axles|Linkage mechansim|
-|**Gestures**|Using mobile||Using voice|
+|**Picking Mechanism**|Electro-magnets|Gear|Rack an pinion||
+|---------------------|----------------|-------------|------------|----------|
+|**Movement Mechanism**|Chain mechanism|Wheel axles|Linkage mechansim|Pulley chain mechanism|
+|**Gestures**|Using mobile|RF module for hand gestures|Using voice|||
