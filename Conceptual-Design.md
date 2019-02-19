@@ -20,7 +20,7 @@ Design a gesture controlled machine which is compact and stable while carrying a
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/glassbox.jpg?raw=true)
 
 ## Function Chart
-![](https://github.com/m-division-2018-2019/Team-16/blob/master/func.jpg?raw=true)
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/func_chart.jpg?raw=true)
 
 
 ## Morphological Chart
