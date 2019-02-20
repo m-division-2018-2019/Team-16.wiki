@@ -17,9 +17,10 @@
 8.Diversity of picking mechanism
 
 
-##Assign Weightage for the stated objectives
+## Assign Weightage for the stated objectives
+
 |Objective|Weightage|
-|---|-----|
+|---------|-----|
 |Stability|10|
 |Reactive|5| 
 |Safety|9|
