@@ -11,8 +11,8 @@
 |8|Diversity of picking mechanism
 
 
-## Ranking
-|Rank|Objective|
+## Weightage
+|Weightage|Objective|
 |---|-----|
 |10|Stability
 |5|Reactive 
@@ -24,13 +24,16 @@
 |5|Diversity of picking mechanism
 
 ## PUGH CHART
-|Objectives|Design 1|Design 2|Design 3|Design 4|
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-----------|-------|--------|----------|----------|
-|Stability|++|+|Datum|+|
-|Safety|+|-|Datum|+|
-|Time efficiency|+|-|Datum|+|
-|Cost|-|-|Datum|0|
-|Ease of use|+|+|Datum|--|
-|Reactive|0|0|Datum|--|
-|Compact|+|--|Datum|+|
-|Diversity of picking mechanism|++|+|Datum|-|
+|Stability|10|++|+|Datum|+|
+|Safety|9|+|-|Datum|+|
+|Time efficiency|8|+|-|Datum|+|
+|Cost|7|-|-|Datum|0|
+|Ease of use|6|+|+|Datum|--|
+|Reactive|5|0|0|Datum|--|
+|Compact|5|+|--|Datum|+|
+|Diversity of picking mechanism|5|++|+|Datum|-|
+|+ score||+58|+21|Datum|+32|
+|- score||-7|-34|Datum|-27|
+|Total||+51|-13|Datum|+5|
