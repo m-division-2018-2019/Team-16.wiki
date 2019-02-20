@@ -1,14 +1,20 @@
-## Objectives
-|S.No.|Objectives|
-|---|-----|
-|1|Stability
-|2|Reactive 
-|3|Safety
-|4|Cost
-|5|Time efficiency
-|6|Ease of use
-|7|Compact
-|8|Diversity of picking mechanism
+## Identified and Prioritised objectives:
+
+1.Stability
+
+2.Reactive 
+
+3.Safety
+
+4.Cost
+
+5.Time efficiency
+
+6.Ease of use
+
+7.Compact
+
+8.Diversity of picking mechanism
 
 
 ## Weightage
@@ -24,7 +30,7 @@
 |5|Diversity of picking mechanism
 
 ## PUGH CHART
-|Objectives|Weightage|Design 1|Design 2|Design 3|Design  4|
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea  4|
 |----------|---------|--------|--------|--------|---------|
 |Stability|10|++|+|Datum|+|
 |Safety|9|+|-|Datum|+|
@@ -37,3 +43,5 @@
 |+ score||+58|+21|Datum|+32|
 |- score||-7|-34|Datum|-27|
 |Total||+51|-13|Datum|+5|
+
+The Best Concept selected is Design Idea 1 
