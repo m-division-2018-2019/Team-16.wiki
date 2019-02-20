@@ -17,17 +17,17 @@
 8.Diversity of picking mechanism
 
 
-## Weightage
-|Weightage|Objective|
+##Assign Weightage for the stated objectives
+|Objective|Weightage|
 |---|-----|
-|10|Stability
-|5|Reactive 
-|9|Safety
-|7|Cost
-|8|Time efficiency
-|6|Ease of use
-|5|Compact
-|5|Diversity of picking mechanism
+|Stability|10|
+|Reactive|5| 
+|Safety|9|
+|Cost|7|
+|Time efficiency|8|
+|Ease of use|6|
+|Compact|5|
+|Diversity of picking mechanism|5|
 
 ## PUGH CHART
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea  4|
