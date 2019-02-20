@@ -24,7 +24,7 @@
 |5|Diversity of picking mechanism
 
 ## PUGH CHART
-|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design  4|
 |----------|---------|--------|--------|--------|---------|
 |Stability|10|++|+|Datum|+|
 |Safety|9|+|-|Datum|+|
