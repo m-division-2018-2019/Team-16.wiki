@@ -59,7 +59,7 @@ The Best Concept selected is Design Idea 1.
 |Ease of use|As Design 1 uses mobile gestures it is easier to use.|
 |Reactive|There is no difference in re activeness of the two designs.|
 |Compact|Design 1 is smaller than Design 3 thus is compact.|
-|Diversity|Picking mechanism used in datum can pick only magnetic materials but using rack and pinion mechanism as in Design 1 can pick any desired type of material.|
+|Diversity||
 
 
 ## Design 2
