@@ -65,7 +65,7 @@ The Best Concept selected is Design Idea 1.
 ## Design 2
 |Objective|Justification|
 |---------|---------------------------------------------------------------|
-|Stability|Taking Design 3 as Datum,Design 2 is more stable. This is because the chain mechanism used foe locomotion in Design 2 provides it more stability.|
+|Stability|Taking Design 3 as Datum,Design 2 is more stable. This is because the chain mechanism used for locomotion in Design 2 provides it more stability.|
 |Safety|Design 3 can be considered to be more safer as using a electromagnet for picking is more safe than a mechanical picker.|
 |Time efficiency|Design 3 is more time efficient than design 2 as more time is taken by the chain mechanism to move around than a wheel and axle mechanism.Thus wasting more time in locomotion.|
 |Cost|Design 2 will cost more as very complex parts are used.|
@@ -77,14 +77,14 @@ The Best Concept selected is Design Idea 1.
 ## Design 4
 |Objective|Justification|
 |---------|--------------|
-|Stability|Taking Design 3 as Datum,Design 2 is more stable. This is because the chain mechanism used foe locomotion in Design 2 provides it more stability.|
-|Safety|Design 3 can be considered to be more safer as using a electromagnet for picking is more safe than a mechanical picker.|
-|Time efficiency|Design 3 is more time efficient than design 2 as more time is taken by the chain mechanism to move around than a wheel and axle mechanism.Thus wasting more time in locomotion.|
-|Cost|Design 2 will cost more as very complex parts are used.|
-|Ease of use|Design 2 uses mobile gestures compared to the voice gestures in Design 3,thus making it more easy to use.|
-|Reactive|There is no difference in re activeness of the two designs.|
-|Compact|Design 2 is larger than design 3 thus not making it compact.|
-|Diversity|Design 2 uses a mechanical picker thus can pick the most diverse objects.Whereas the electromagnet of the Design 3 can only pick magnetic materials.|
+|Stability|Design 4 is more stable. The linkage mechanism used for locomotion in Design 4 provides it more stability.|
+|Safety|Design 4 is more safer compared to datum because it is more stable.|
+|Time efficiency|Design 4 is more time efficient than design 3 as it consumes less time .|
+|Cost|There is not difference in cost.|
+|Ease of use|Design 4 uses hand gestures compared to the voice gestures in Design 3,thus making it more easy to use.|
+|Reactive|Design 4 is less reactive than datum.|
+|Compact|Design 4 is small than design 3 thus making it compact.|
+|Diversity|Design 4 uses a mechanical|
 
 
 ## Finalised Design:
