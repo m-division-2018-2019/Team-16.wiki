@@ -59,3 +59,10 @@ The Best Concept selected is Design Idea 1.
 |Reactive|There is no difference in re activeness of the two designs.|
 |Compact|Design 2 is larger than design 3 thus not making it compact.|
 |Diversity|Design 2 uses a mechanical picker thus can pick the most diverse objects.Whereas the electromagnet of the Design 3 can only pick magnetic materials.|
+
+
+
+
+## Finalised Design:
+## Design 1
+Uses gear train mechnism for picking.Uses stepper motor for movement of the links. Works on mobile gestures. Makes use of wheel and axle for locomotion.
