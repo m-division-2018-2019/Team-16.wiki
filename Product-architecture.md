@@ -60,7 +60,7 @@ The Best Concept selected is Design Idea 1.
 |Reactive|There is no difference in re activeness of the two designs.|
 |Compact|Design 1 is smaller than Design 3 thus is compact.|
 |Diversity|Picking mechanism used in datum can pick only magnetic materials but using rack and pinion mechanism as in Design 1 can pick any desired type of material.|
-|
+
 
 ## Design 2
 |Objective|Justification|
@@ -74,6 +74,17 @@ The Best Concept selected is Design Idea 1.
 |Compact|Design 2 is larger than design 3 thus not making it compact.|
 |Diversity|Design 2 uses a mechanical picker thus can pick the most diverse objects.Whereas the electromagnet of the Design 3 can only pick magnetic materials.|
 
+## Design 4
+|Objective|Justification|
+|---------|--------------|
+|Stability|Taking Design 3 as Datum,Design 2 is more stable. This is because the chain mechanism used foe locomotion in Design 2 provides it more stability.|
+|Safety|Design 3 can be considered to be more safer as using a electromagnet for picking is more safe than a mechanical picker.|
+|Time efficiency|Design 3 is more time efficient than design 2 as more time is taken by the chain mechanism to move around than a wheel and axle mechanism.Thus wasting more time in locomotion.|
+|Cost|Design 2 will cost more as very complex parts are used.|
+|Ease of use|Design 2 uses mobile gestures compared to the voice gestures in Design 3,thus making it more easy to use.|
+|Reactive|There is no difference in re activeness of the two designs.|
+|Compact|Design 2 is larger than design 3 thus not making it compact.|
+|Diversity|Design 2 uses a mechanical picker thus can pick the most diverse objects.Whereas the electromagnet of the Design 3 can only pick magnetic materials.|
 
 
 ## Finalised Design:
