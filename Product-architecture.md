@@ -65,4 +65,5 @@ The Best Concept selected is Design Idea 1.
 
 ## Finalised Design:
 ## Design 1
+![](https://scontent.fblr4-1.fna.fbcdn.net/v/t1.0-9/52598593_1809498869156084_7692443386715832320_o.jpg?_nc_cat=102&_nc_ht=scontent.fblr4-1.fna&oh=f70ce9d9c8319a33ae5f1e2c167243a1&oe=5CDD8DD7)
 Uses gear train mechnism for picking.Uses stepper motor for movement of the links. Works on mobile gestures. Makes use of wheel and axle for locomotion.
