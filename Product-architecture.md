@@ -52,14 +52,14 @@ The Best Concept selected is Design Idea 1.
 ## Design 1
 |Objective|Justification|
 |----------|-----------------|
-|Stability|The mechanical picker is stable |
-|Safety|Design 1 doesn't have harmful components (with sharp edges) compared to Design 3(datum)|
-|Time efficiency|Locomotion through wheels is easier and less time consuming as in Design 1|
-|Cost|In Design 1 complex components are used|
-|Ease of use|As Design 1 uses mobile gestures it is easier to use|
-|Reactive|There is no difference in re activeness of the two designs|
-|Compact|Design 1 is smaller than Design 3 thus it is compact|
-|Diversity|Picking mechanism used in datum can pick only magnetic materials but using rack and pinion mechanism as in Design 1 can pick any desired type of material|
+|Stability||
+|Safety|Design 1 doesn't have harmful components (with sharp edges) compared to Design 3(datum) so Design 1 is more safer.|
+|Time efficiency|Locomotion through wheels is easier and less time consuming as in Design 1.|
+|Cost|In Design 1 complex components are used so is more expensive.|
+|Ease of use|As Design 1 uses mobile gestures it is easier to use.|
+|Reactive|There is no difference in re activeness of the two designs.|
+|Compact|Design 1 is smaller than Design 3 thus is compact.|
+|Diversity|Picking mechanism used in datum can pick only magnetic materials but using rack and pinion mechanism as in Design 1 can pick any desired type of material.|
 |
 
 ## Design 2
