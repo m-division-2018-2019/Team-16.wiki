@@ -48,6 +48,20 @@
 The Best Concept selected is Design Idea 1.
 
 ## Justification of the PUGH chart
+
+## Design 1
+|Objective|Justification|
+|----------|-----------------|
+|Stability|The mechanical picker is stable |
+|Safety|Design 1 doesn't have harmful components (with sharp edges) compared to Design 3(datum)|
+|Time efficiency|Locomotion through wheels is easier and less time consuming as in Design 1|
+|Cost|In Design 1 complex components are used|
+|Ease of use|As Design 1 uses mobile gestures it is easier to use|
+|Reactive|There is no difference in re activeness of the two designs|
+|Compact|Design 1 is smaller than Design 3 thus it is compact|
+|Diversity|Picking mechanism used in datum can pick only magnetic materials but using rack and pinion mechanism as in Design 1 can pick any desired type of material|
+|
+
 ## Design 2
 |Objective|Justification|
 |---------|---------------------------------------------------------------|
@@ -59,7 +73,6 @@ The Best Concept selected is Design Idea 1.
 |Reactive|There is no difference in re activeness of the two designs.|
 |Compact|Design 2 is larger than design 3 thus not making it compact.|
 |Diversity|Design 2 uses a mechanical picker thus can pick the most diverse objects.Whereas the electromagnet of the Design 3 can only pick magnetic materials.|
-
 
 
 
