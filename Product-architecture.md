@@ -59,7 +59,7 @@ The Best Concept selected is Design Idea 1.
 |Ease of use|As Design 1 uses mobile gestures it is easier to use.|
 |Reactive|There is no difference in re activeness of the two designs.|
 |Compact|Design 1 is smaller than Design 3 thus is compact.|
-|Diversity||
+|Diversity|Picking mechanism used in datum, picks only magnetic materials whereas rack and pinion in Design 1 can pick all types of objects.|
 
 
 ## Design 2
@@ -84,7 +84,7 @@ The Best Concept selected is Design Idea 1.
 |Ease of use|Design 4 uses hand gestures compared to the voice gestures in Design 3,thus making it more easy to use.|
 |Reactive|Design 4 is less reactive than datum.|
 |Compact|Design 4 is small than design 3 thus making it compact.|
-|Diversity|Design 4 uses a mechanical|
+|Diversity|Design 4 uses a mechanical lifter ,is less diverse whereas datum uses electromagnet picker.|
 
 
 ## Finalised Design:
