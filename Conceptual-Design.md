@@ -2,6 +2,13 @@
 
 Design a gesture controlled machine which is compact and stable while carrying a payload, is time efficient and performs the required number of to and fro motions in required time. The payload to be carried out by the machine, should weigh less than 100g.  The machine should weigh less than 1.5 kilograms and it should work for a span of 1 hour continuously. Machine should not expose any parts except for the locomotives and the payload carrier and it should not have sharp edges for the locomotives and should cost less than Rs.5000/- in making and it should be built within 2 months. The machine should be controlled by mobile gestures and should carry the payload to the desired destination. It should detect and stop if a human is on it's way .And should alert (i.e glow LED's) if any other obstacle.
 
+### Functional  structure(write detailed system subfunctions for each use case)
+|sl.no|user case|subfunctions list|
+|----------------|-----------------------|------------------------|
+|1.|Guiding|Accepting the command through mobile gestures|
+            
+
+
 
 ## List of inputs and outputs of the robot
 
