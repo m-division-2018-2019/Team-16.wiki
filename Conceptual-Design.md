@@ -6,10 +6,16 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |sl.no|user case|subfunctions list|
 |----------------|-----------------------|------------------------|
 |1.|Guiding|Accepting the command through mobile gestures|
+| | |Perform the given instructions|
+|2.|Picking |Pick the object|
+| | |Maintain the stability with the object|
+| | |Hold the object firmly|
+|3.|Placing|Place the object as per the instructions|
+| | |bring the object to the destination|
+|4.|Detecting|Sense the obstacle|
+| | |Alert if the obstacle is found|
+| | |Stop the machine|
             
-
-
-
 ## List of inputs and outputs of the robot
 
 |Input|Output|
