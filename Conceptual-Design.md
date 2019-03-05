@@ -42,10 +42,10 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |**Movement Mechanism**|Chain mechanism|Wheel axles|Linkage mechansim|Pulley chain mechanism|
 |**Gestures**|Using mobile|RF module for hand gestures|Using voice|||
 
-## Interaction between subsystems
+## Interaction details between subsystems
 | | |Controlling unit|Placing unit|Detecting unit|
 |--|-----|-----------|------------|------------|
-|Picking unit|Material|No|Yes|NO|
+|Picking unit|Material|No|Yes|No|
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
 
