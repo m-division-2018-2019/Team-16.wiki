@@ -76,12 +76,14 @@ The Best Concept selected is Design Idea 1.
 ## Design 3
 |Objective|Justification|
 |------------|-------------------------|
-|stability|Design 3 is chosen as datum because of its simple stable organised structure|
-|safety|Design 3 is chosen as datum because no sharp or harm tools is used.|
-|time efficiency|design 3 is chosen for datum because of its simple and stable structure it consumes less time for travelling|
-|cost|design 3 is chosen for datum since it is cost effective|
-|ease of use|design 3 chosen for datum because voice gestures  better synchronize with other components to give effective response|
-|reac
+|Stability|Design 3 is chosen as datum because of its simple stable organised structure.|
+|Safety|Design 3 is chosen as datum because no sharp or harm tools is used.|
+|Time efficiency|Design 3 is chosen for datum because of its simple and stable structure it consumes less time for travelling.|
+|Cost|Design 3 is chosen for datum since it is cost effective.|
+|Ease of use|Design 3 chosen for datum because voice gestures  better synchronize with other components to give effective response.|
+|Reactive|Design 3 is chosen for datum because it is neither high reactive nor low reactive.|
+|Compact|Design 3 is chosen for datum because it is compact in size reducing the complexity of the system.|
+|Diversity|Design 3 chosen for datum because its picking unit includes electromagnet and magnetic principles.| 
 
 ## Design 4
 |Objective|Justification|
