@@ -73,6 +73,15 @@ The Best Concept selected is Design Idea 1.
 |Reactive|There is no difference in re activeness of the two designs.|
 |Compact|Design 2 is larger than design 3 thus not making it compact.|
 |Diversity|Design 2 uses a mechanical picker thus can pick the most diverse objects.Whereas the electromagnet of the Design 3 can only pick magnetic materials.|
+## Design 3
+|Objective|Justification|
+|------------|-------------------------|
+|stability|Design 3 is chosen as datum because of its simple stable organised structure|
+|safety|Design 3 is chosen as datum because no sharp or harm tools is used.|
+|time efficiency|design 3 is chosen for datum because of its simple and stable structure it consumes less time for travelling|
+|cost|design 3 is chosen for datum since it is cost effective|
+|ease of use|design 3 chosen for datum because voice gestures  better synchronize with other components to give effective response|
+|reac
 
 ## Design 4
 |Objective|Justification|
