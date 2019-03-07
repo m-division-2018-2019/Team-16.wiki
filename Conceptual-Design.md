@@ -62,7 +62,7 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
 
-Explanation:Picking of an object is carried out by gripper which picks object and hold firmly until it reach desired destination gripper is a combination of mechanical linkage and electrical motor it is installed with sensor to detect object and to carry out open and close function supported by spur gears. 
+Explanation:Picking of an object is carried out by gripper which picks object and hold firmly until it reach desired destination gripper is a combination of mechanical linkage and electrical motor it is installed with sensor to detect object and to carry out open and close function supported by spur gears.Thus the gripper interacts with placing and controlling unit in the form of material and energy i.e object to be moved and power supply and mechanical energy. And with detecting unit as data by providing the obstacles whereabouts.
 
 | | |Controlling unit|Picking unit|Detecting unit|
 |--|-----|-----------|------------|------------|
@@ -71,7 +71,7 @@ Explanation:Picking of an object is carried out by gripper which picks object an
 | |Data|Yes |No |Yes |
 
 
-Explanation:Placing unit basically includes three parts the first part include base designing usually base supports the whole assembly of the robot and link assembly is connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle.and the second part includes linkage 1 which is connected from base to linkage 2 to other end and the third part includes linkage 2 is connected to the gripper and the movement of link is controlled by dc motor and the main part base is driven by the 4 dc motors with the help of ardiuno mega 2560 which help in reaching the desired destination to place the object.
+Explanation:Placing unit basically includes three parts, the first part include base which supports the whole base assembly. And links are connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle. And the second part includes linkage 1 which is connected from base to linkage 2 to other end. And the third part includes linkage 2 is connected to the gripper and the movement of link is controlled by dc motor and the main part base is driven by the 4 dc motors with the help of ardiuno mega 2560 which help in reaching the desired destination to place the object.Here 
 
 | | |Controlling unit|Picking unit|Placing unit|
 |--|-----|-----------|------------|------------|
@@ -79,11 +79,12 @@ Explanation:Placing unit basically includes three parts the first part include b
 |  |Energy|No |No |No |
 | |Data|Yes |Yes |Yes |
 
-Explanation:Detecting unit is mainly operated by IR sensor which is installed near the gripper usually whenever the object 
-comes in the range of sensor and sends signal to perform the functions like open or close and simultaneously the LEDs present near the gripper is turned on and beep sound is heared which is made to install at the back of base acting as notification .
+Explanation:Detecting unit uses the IR sensor which is installed near the gripper when the object 
+comes in the range of sensor and sends signal to perform the functions like open or close and simultaneously the LEDs present near the gripper is turned on and beep sound is given out which acts as a notification .
 
 | | |Picking unit|Placing unit|Detecting unit|
 |--|-----|-----------|------------|------------|
 |Controlling unit|Material|No |No |No |
 |  |Energy|No |No |No |
 | |Data|Yes |Yes |Yes |
+Explanation: Controlling unit consists of the arduino board and sensors. Here the entire movement of the robot is controlled. With mobile gestures this system controls all other systems of the robot. Thus this system interacts with all other systems only in terms of data.
