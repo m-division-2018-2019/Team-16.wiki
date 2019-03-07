@@ -61,14 +61,15 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |Picking unit|Material|No|Yes|No|
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
-|Explanation|      |
-|-------------------|-------------------|
+
+Explanation:Picking of an object is carried out by gripper which picks object and hold firmly until it reach desired destination gripper is a combination of mechanical linkage and electrical motor it is installed with sensor to detect object and to carry out open and close function supported by spur gears. 
 
 | | |Controlling unit|Picking unit|Detecting unit|
 |--|-----|-----------|------------|------------|
 |Placing unit|Material|No |Yes |No |
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
+Explanation:Placing unit basically includes three parts the first part include base designing usually base supports the whole assembly of the robot and link assembly is connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle.
 
 | | |Controlling unit|Picking unit|Placing unit|
 |--|-----|-----------|------------|------------|
