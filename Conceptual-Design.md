@@ -69,13 +69,18 @@ Explanation:Picking of an object is carried out by gripper which picks object an
 |Placing unit|Material|No |Yes |No |
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
-Explanation:Placing unit basically includes three parts the first part include base designing usually base supports the whole assembly of the robot and link assembly is connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle.
+
+
+Explanation:Placing unit basically includes three parts the first part include base designing usually base supports the whole assembly of the robot and link assembly is connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle.and the second part includes linkage 1 which is connected from base to linkage 2 to other end and the third part includes linkage 2 is connected to the gripper and the movement of link is controlled by dc motor and the main part base is driven by the 4 dc motors with the help of ardiuno mega 2560 which help in reaching the desired destination to place the object.
 
 | | |Controlling unit|Picking unit|Placing unit|
 |--|-----|-----------|------------|------------|
 |Detecting unit|Material|No |No |No |
 |  |Energy|No |No |No |
 | |Data|Yes |Yes |Yes |
+
+Explanation:Detecting unit is mainly operated by IR sensor which is installed near the gripper usually whenever the object 
+comes in the range of sensor and sends signal to perform the functions like open or close and simultaneously the LEDs present near the gripper is turned on and beep sound is heared which is made to install at the back of base acting as notification .
 
 | | |Picking unit|Placing unit|Detecting unit|
 |--|-----|-----------|------------|------------|
