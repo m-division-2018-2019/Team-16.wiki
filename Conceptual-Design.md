@@ -45,7 +45,7 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |sl.no|subsystems|
 |-----------|--------------|
 |1.|Picking unit|
-|2.|Placing unit|
+|2.|Linkage|
 |3.|Detecting unit|
 |4.|Controlling unit|
 ## Interaction details
@@ -56,28 +56,28 @@ Design a gesture controlled machine which is compact and stable while carrying a
 | Data interaction|Transmission of signals from one subsystem to another.|
 
 ## Interaction details between subsystems
-| | |Controlling unit|Placing unit|Detecting unit|
+| | |Controlling unit|Linkage|Detecting unit|
 |--|-----|-----------|------------|------------|
 |Picking unit|Material|No|Yes|No|
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
 
-Explanation:Picking of an object is carried out by gripper which picks object and hold firmly until it reach desired destination gripper is a combination of mechanical linkage and electrical motor it is installed with sensor to detect object and to carry out open and close function supported by spur gears.Thus the gripper interacts with placing and controlling unit in the form of material and energy i.e object to be moved and power supply and mechanical energy. And with detecting unit as data by providing the obstacles whereabouts.
+Explanation:Picking of an object is carried out by gripper which picks object and hold firmly until it reach desired destination gripper is a combination of mechanical linkage and electrical motor it is installed with sensor to detect object and to carry out open and close function supported by spur gears.Thus the gripper interacts with linkage and controlling unit in the form of material and energy i.e object to be moved and power supply and mechanical energy. And with detecting unit as data by providing the obstacles whereabouts.
 
 | | |Controlling unit|Picking unit|Detecting unit|
 |--|-----|-----------|------------|------------|
-|Placing unit|Material|No |Yes |No |
+|Linkage|Material|No |Yes |No |
 |  |Energy|No |Yes |No |
-| |Data|Yes |No |Yes |
+| |Data|Yes |No |No |
 
 
-Explanation:Placing unit basically includes three parts, the first part include base which supports the whole base assembly. And links are connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle. And the second part includes linkage 1 which is connected from base to linkage 2 to other end. And the third part includes linkage 2 is connected to the gripper and the movement of link is controlled by dc motor and the main part base is driven by the 4 dc motors with the help of ardiuno mega 2560 which help in reaching the desired destination to place the object.Here 
+Explanation:Placing unit consists three parts, the first part include base which supports the whole base assembly. And links are connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle. And the second part includes linkage 1 which is connected from base to linkage 2 to other end. And the third part includes linkage 2 is connected to the gripper and the movement of link is controlled by dc motor and the main part base is driven by the 4 dc motors with the help of ardiuno mega 2560 which help in reaching the desired destination to place the object.Here 
 
 | | |Controlling unit|Picking unit|Placing unit|
 |--|-----|-----------|------------|------------|
 |Detecting unit|Material|No |No |No |
 |  |Energy|No |No |No |
-| |Data|Yes |Yes |Yes |
+| |Data|Yes |Yes |No|
 
 Explanation:Detecting unit uses the IR sensor which is installed near the gripper when the object 
 comes in the range of sensor and sends signal to perform the functions like open or close and simultaneously the LEDs present near the gripper is turned on and beep sound is given out which acts as a notification .
