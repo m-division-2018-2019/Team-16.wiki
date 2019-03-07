@@ -49,9 +49,11 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |3.|Detecting unit|
 |4.|Controlling unit|
 ## Interaction details
-Material interaction:Every solid parts supporting other subsystem with partial rigidity.
-Energy interaction:The power source supply from external source(i.e Battery) to initiate the other subsystems.
-Data interaction:Transmission of signals from one subsystem to another.
+|           |              |
+|------------------------|------------------------------------|
+| Material interaction|Every solid parts supporting other subsystem with partial rigidity.|
+| Energy interaction|The power source supply from external source(i.e Battery) to initiate the other subsystems.|
+| Data interaction|Transmission of signals from one subsystem to another.|
 
 ## Interaction details between subsystems
 | | |Controlling unit|Placing unit|Detecting unit|
