@@ -73,7 +73,7 @@ Explanation:Picking of an object is carried out by gripper which picks object an
 
 Explanation:Placing unit consists three parts, the first part include base which supports the whole base assembly. And links are connected to the base by means of screws and two servo motors are fixed at the base which helps in rotating it through desired angle. And the second part includes linkage 1 which is connected from base to linkage 2 to other end. And the third part includes linkage 2 is connected to the gripper and the movement of link is controlled by dc motor and the main part base is driven by the 4 dc motors with the help of ardiuno mega 2560 which help in reaching the desired destination to place the object.Here 
 
-| | |Controlling unit|Picking unit|Placing unit|
+| | |Controlling unit|Picking unit|Linkage|
 |--|-----|-----------|------------|------------|
 |Detecting unit|Material|No |No |No |
 |  |Energy|No |No |No |
@@ -82,7 +82,7 @@ Explanation:Placing unit consists three parts, the first part include base which
 Explanation:Detecting unit uses the IR sensor which is installed near the gripper when the object 
 comes in the range of sensor and sends signal to perform the functions like open or close and simultaneously the LEDs present near the gripper is turned on and beep sound is given out which acts as a notification .
 
-| | |Picking unit|Placing unit|Detecting unit|
+| | |Picking unit|Linkage|Detecting unit|
 |--|-----|-----------|------------|------------|
 |Controlling unit|Material|No |No |No |
 |  |Energy|No |No |No |
