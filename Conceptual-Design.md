@@ -61,7 +61,8 @@ Design a gesture controlled machine which is compact and stable while carrying a
 |Picking unit|Material|No|Yes|No|
 |  |Energy|No |Yes |No |
 | |Data|Yes |No |Yes |
-# Explanation:
+|Explanation|      |
+|-------------------|-------------------|
 
 | | |Controlling unit|Picking unit|Detecting unit|
 |--|-----|-----------|------------|------------|
