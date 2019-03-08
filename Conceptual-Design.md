@@ -87,4 +87,6 @@ comes in the range of sensor and sends signal to perform the functions like open
 |Controlling unit|Material|No |No |No |
 |  |Energy|No |No |No |
 | |Data|Yes |Yes |Yes |
+
+
 Explanation: Controlling unit consists of the arduino board and sensors. Here the entire movement of the robot is controlled. With mobile gestures this system controls all other systems of the robot. Thus this system interacts with all other systems only in terms of data.
