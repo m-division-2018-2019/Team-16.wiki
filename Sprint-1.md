@@ -1,0 +1,11 @@
+# Picking and Placing System
+
+## Bill of Materials
+|Sl.no.|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication Process if needed|
+|--|---------------|---------------------|-------------------------------------|-------|---------------------|
+|1.|Micro controller|Arduino Mega 2560|Controls the machine|1|-|
+|2.|Bread board|Plastic and copper|Used for connections|1|-|
+|3.|Micro Sevro motor|-|5gm-cm, 180*|2|-|
+|4.|Grippers|Plastic|Grips the object|2|Cutting and bending to attach to the motors|
+|5.|Jumper wires|-|Connecting wires|8|-|
+|6.|Spur Gear|Plastic|-|2|Attached to the motors
