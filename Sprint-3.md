@@ -10,5 +10,8 @@
 |5|IR sensor|-|Measure the heat of an object as well as detects the motion|2|-|
 |6|Jumper wires|-|Connecting wires||-|
 |7|Battery(12 v and 9 v)|-|Source of electrical energy|1 each|-|
+|8|Switch|-|To turn ON and turn OFF|1|-|
+|9|Metal sheet|-|Base on which components are mounted|1|Cutting the sheet in required shape to attach wheels and DC motors|
+|10|Wheels|Plastic and rubber|Drives the bot|4|-|
 
 
