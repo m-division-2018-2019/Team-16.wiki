@@ -14,4 +14,5 @@
 |9|Metal sheet|-|Base on which components are mounted|1|Cutting the sheet in required shape to attach wheels and DC motors|
 |10|Wheels|Plastic and rubber|Drives the bot|4|-|
 
-
+## Circuit Diagram
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/WhatsApp%20Image%202019-03-10%20at%2010.13.25%20PM%20(1).jpeg?raw=true)
