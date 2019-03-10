@@ -5,12 +5,12 @@
 |---|---------|----------------------|--------------|-------|----------|
 |1|Micro controller|Arduino Mega 2560|Controls the machine|1|-|
 |2|Bread board|Plastic and copper|Used for the connections|1|-|
-|3|DC motor|-|Converts direct current electrical energy into mechanical energy|4|-|
+|3|DC motor||Converts direct current electrical energy into mechanical energy|4|-|
 |4|Relay|-|Controls circuit functions as the coupling between the input and output circuits|4|-|
-|5|IR sensor|-|Measure the heat of an object as well as detects the motion|2|-|
+|5|IR sensor|Carbon ceramic composite and piezoelectric ceramics|Measure the heat of an object as well as detects the motion|2|-|
 |6|Jumper wires|Plastic,copper and tin plated wires|Connecting wires||-|
 |7|Battery(12 v and 9 v)|-|Source of electrical energy|1 each|-|
-|8|Switch|-|To turn ON and turn OFF|1|-|
+|8|Switch|Plastic and copper wires|To turn ON and turn OFF|1|-|
 |9|Metal sheet|-|Base on which components are mounted|1|Cutting the sheet in required shape to attach wheels and DC motors|
 |10|Wheels|Plastic and rubber|Drives the bot|4|-|
 
