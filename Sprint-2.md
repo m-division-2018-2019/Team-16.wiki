@@ -9,7 +9,7 @@
 |3.|Micro Stepper motor|Permanent magnets and coils|Rotate the links at angles|2|-|
 |4.|Links|Metal|Makes the arm of the machine|2|Cutting and bending to attach to the motors|
 |5.|Jumper wires|Plastics,copper and tin plated wires|Connecting wires|8|-|
-|6.|Clamps|Plastic|-|2|Holds the links and the motors|
+|6.|Clamps|Plastic|Holds the links and the motors|2|-|
 
 
 ## Circuit Diagram
