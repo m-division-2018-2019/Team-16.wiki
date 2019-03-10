@@ -10,6 +10,6 @@
 |6|Piezo Buzzer|Metal plate(brass or stainless steel) and piezoceramic disc|Audio signalling device|1|-|
 |7|LED's|Semiconductors like GaAs , GaP|Emits light when activated|2|-|
 
-# Circuit Diagram
+## Circuit Diagram
 
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/WhatsApp%20Image%202019-03-10%20at%209.34.03%20PM.jpeg)
