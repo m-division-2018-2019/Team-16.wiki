@@ -9,3 +9,4 @@
 |5|Ultrasonic sensor|-|Sense the obstacle and measures distance from it|1|-|
 |6|Piezo Buzzer|Metal plate(brass or stainless steel) and piezoceramic disc|Audio signalling device|1|-|
 |7|LED's|Semiconductors like GaAs , GaP|Emits light when activated|2|-|
+
