@@ -5,10 +5,10 @@
 |--|---------------|---------------------|-------------------------------------|-------|---------------------|
 |1.|Micro controller|Arduino Mega 2560|Controls the machine|1|-|
 |2.|Bread board|Plastic and copper|Used for connections|1|-|
-|3.|Micro Sevro motor|-|5gm-cm, 180*|2|-|
+|3.|Micro Sevro motor|Copper,polyethylene and stainless steel|5gm-cm, 180*|2|-|
 |4.|Grippers|Plastic|Grips the object|2|Cutting and bending to attach to the motors|
-|5.|Jumper wires|-|Connecting wires|8|-|
-|6.|Spur Gear|Plastic|-|2|Attached to the motors|
+|5.|Jumper wires|Plastic,copper and tin plated wires|Connecting wires|8|-|
+|6.|Spur Gear|Plastic|Transmit power between parallel shafts|2|Attached to the motors|
 
 
 ## Circuit Diagram
