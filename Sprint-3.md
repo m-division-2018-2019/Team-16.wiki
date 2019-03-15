@@ -16,3 +16,7 @@
 
 ## Circuit Diagram
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/locomotion.jpg?raw=true)
+
+
+## Flow Chart
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/flowheel.jpg?raw=true)
