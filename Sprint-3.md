@@ -22,4 +22,4 @@
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/flowheel.jpg?raw=true)
 
 ## CAD
-![](https://github.com/m-division-2018-2019/Team-16/blob/master/body.jpeg?raw=true)
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/wheel.jpeg?raw=true)
