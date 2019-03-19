@@ -19,3 +19,9 @@
 
 ## Flow Chart
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/gripperflow.jpg?raw=true)
+
+
+
+
+## CAD
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/grip.jpg?raw=true)
