@@ -5,7 +5,7 @@
 |---|---------|----------------------|--------------|-------|----------|
 |1|DC motor|Magnet and coil|Converts direct current electrical energy into mechanical energy|2|-|
 |2|Relay|Alloys containing silver and plastic|Controls circuit functions as the coupling between the input and output circuits|2|-|
-|3|Jumper wires|Plastic,copper and tin plated wires|Connecting wires|30|-|
+|3|Jumper wires|Plastic,copper and tin plated wires|Connecting wires|6|-|
 |4|Battery(12 v and 9 v)|Metals and electrolytes |Source of electrical energy|1 each|-|
 |5|Switch|Plastic and copper wires|To turn ON and turn OFF|1|-|
 |6|Metal sheet|-|Base on which components are mounted|1|Cutting the sheet in required shape to attach wheels and DC motors|
