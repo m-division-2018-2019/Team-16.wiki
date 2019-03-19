@@ -8,8 +8,8 @@
 |3.|Micro Sevro motor|Copper,polyethylene and stainless steel|5gm-cm, 180*|2|-|
 |4.|Grippers|Plastic|Grips the object|2|Cutting and bending to attach to the motors|
 |5.|Jumper wires|Plastic,copper and tin plated wires|Connecting wires|8|-|
-|6.|Spur Gear|Plastic|Transmit power between parallel shafts|2|Attached to the motors|
-
+|6.|Spur Gear|Plastic|Transmit power between parallel shafts|2|Attached to the motor|
+|7.|Rack|Plastic|Facilitate the movement of the gripper.|1|Attach with the gripper|
 
 ## Circuit Diagram
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/gripper_circuit.jpg?raw=true)
