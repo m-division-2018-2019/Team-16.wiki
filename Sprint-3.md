@@ -12,8 +12,7 @@
 |7|Wheels|Plastic and rubber|Drives the bot|4|-|
 
 ## Circuit Diagram
-![](https://github.com/m-division-2018-2019/Team-16/blob/master/locomotion.jpg?raw=true)
-
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/Untitled.jpg?raw=true)
 
 ## Flow Chart
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/flowheel.jpg?raw=true)
