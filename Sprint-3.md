@@ -4,7 +4,7 @@
 |Sl.no.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |---|---------|----------------------|--------------|-------|----------|
 |1|DC motor|Magnet and coil|Converts direct current electrical energy into mechanical energy|2|-|
-|2|Relay|Alloys containing silver and plastic|Controls circuit functions as the coupling between the input and output circuits|4|-|
+|2|Relay|Alloys containing silver and plastic|Controls circuit functions as the coupling between the input and output circuits|2|-|
 |3|Jumper wires|Plastic,copper and tin plated wires|Connecting wires|30|-|
 |4|Battery(12 v and 9 v)|Metals and electrolytes |Source of electrical energy|1 each|-|
 |5|Switch|Plastic and copper wires|To turn ON and turn OFF|1|-|
