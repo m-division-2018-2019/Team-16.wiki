@@ -4,12 +4,11 @@
 ## Bill of materials
 |Sl.no.|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |--|---------------|---------------------|-------------------------------------|-------|---------------------|
-|1.|Micro controller|Arduino Mega 2560|Controls the machine|1|-|
-|2.|Bread board|Plastic and copper|Used for connections|1|-|
-|3.|Micro Stepper motor|Permanent magnets and coils|Rotate the links at angles|2|-|
-|4.|Links|Metal|Makes the arm of the machine|2|Cutting and bending to attach to the motors|
-|5.|Jumper wires|Plastics,copper and tin plated wires|Connecting wires|8|-|
-|6.|Clamps|Plastic|Holds the links and the motors|2|-|
+|1.|Micro Servo motor|180* 5gm|Rotate the links at angles|2|-|
+|2.|Links|Acrylic Sheet|Makes the arm of the machine|2|Cutting and bending to attach to the motors|
+|3.|Jumper wires|Plastics,copper and tin plated wires|Connecting wires|8|-|
+|4.|Clamps|Acrylic Sheet|Holds the links and the motors|2|-|
+|5.|Nut and Bolts|Metal|Holds the links together|3|-|
 
 
 ## Circuit Diagram
