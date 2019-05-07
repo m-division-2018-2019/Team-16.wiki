@@ -27,4 +27,4 @@
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/grip.jpg?raw=true)
 
 ## Functionality test report
-The picking and placing unit has integration of arm,supp
+The picking and placing unit contains gripper mainly designed for the picking of the objects like cube boxes , rectangular shaped boxes etc.The  design is made in such way that servo motors is used to control this system before grabbing the objects gripper is in its original position as we come closer to the object  to pick, servo is set to zero degree such that it widens and ready to grab the object and again in order to hold the object the servo is set to 180 degree such that it hold the object firmly and all this functionality of the gripper is being controlled by gesture using Bluetooth module and MIT app 
