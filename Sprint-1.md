@@ -25,3 +25,6 @@
 
 ## CAD
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/grip.jpg?raw=true)
+
+## Functionality test report
+The picking and placing unit has integration of arm,supp
