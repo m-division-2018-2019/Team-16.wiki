@@ -8,6 +8,7 @@ The plan of the first sprint was to build a stable base for the machine. And add
 |Energy interaction|2|
 |Data interaction|1|
 |Material interaction|0|
+|Special interaction|0|
 
 0-No interaction
 1-Input
