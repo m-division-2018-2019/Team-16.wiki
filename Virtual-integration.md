@@ -2,6 +2,7 @@
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/fullentiresystemassembly.jpg?raw=true)
 
 # Flowchart of entire system
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/WhatsApp%20Image%202019-05-08%20at%202.15.17%20PM.jpeg?raw=true)
 
 # Circuit diagram of entire system
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/entire%20system.png?raw=true)
