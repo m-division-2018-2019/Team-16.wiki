@@ -21,3 +21,6 @@
 
 ## CAD
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/link.jpg?raw=true)
+
+## Functionality Report
+We fitted the motors into the grooves created in the CAD design. Later after bolting the links, we tested each servo motor with arduino's standard inbuilt codes for servo sweep. Later by trial and error we found out the angles at which the links must rotate. Later we integrated this into our code, and on integration with bluetooth the functionality of this system was done.
