@@ -19,3 +19,6 @@
 
 ## CAD
 ![](https://github.com/m-division-2018-2019/Team-16/blob/master/wheel.jpeg?raw=true)
+
+## Functionality Report
+The electronics of this system mainly consisted of DC motors which were supported by motor drivers. We tested each motor with standard functions first in testing. Then we integrated the functions with bluetooth by creating an app for it.
