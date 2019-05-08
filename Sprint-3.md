@@ -13,7 +13,7 @@
 
 ## Circuit Diagram
 
-
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/gripper.png?raw=true)
 
 
 
