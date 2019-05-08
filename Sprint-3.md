@@ -12,7 +12,7 @@
 |7.|Rack|Plastic|Facilitate the movement of the gripper.|1|Attach with the gripper|
 
 ## Circuit Diagram
-![](https://github.com/m-division-2018-2019/Team-16/blob/master/gripper_circuit.jpg?raw=true)
+
 
 
 
