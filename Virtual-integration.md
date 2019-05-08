@@ -5,7 +5,6 @@
 # Circuit diagram of entire system
 
 # Bill of material of entire system
-## Bill of Materials
 |Sl.no.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |---|---------|----------------------|--------------|-------|----------|
 |1.|DC motor|Magnet and coil|Converts direct current electrical energy into mechanical energy|2|-|
