@@ -1,4 +1,5 @@
 # 3-D image of assembly 
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/fullentiresystemassembly.jpg?raw=true)
 
 # Flowchart of entire system
 
