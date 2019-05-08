@@ -12,7 +12,7 @@
 
 
 ## Circuit Diagram
-![](https://github.com/m-division-2018-2019/Team-16/blob/master/WhatsApp%20Image%202019-03-10%20at%2010.00.48%20PM.jpeg)
+![](https://github.com/m-division-2018-2019/Team-16/blob/master/gripper_circuit.jpg?raw=true)
 
 
 ## Flow Chart
