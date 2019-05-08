@@ -4,7 +4,7 @@ The picking and placing unit constitutes gripper part of the system and  acrylic
 ## System interaction plan
 *|input/output unit|
 |------------|---------------------|
-|Energy|             |
-|data|              |
-|material|             |
+|Energy|     1 2        |
+|data|          1    |
+|material|       1 2      |
 
